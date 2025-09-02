@@ -363,6 +363,7 @@ const styles = {
     fontWeight: "bold",
     marginBottom: "10px",
     textAlign: "center",
+     color: "#0a0343ff",
   },
   highlight: {
     color: "#0a0343ff",

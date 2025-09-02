@@ -430,6 +430,21 @@
   color: #82caff;
 }
 
+[data-theme="dark"] .blog-card,
+[data-theme="dark"] .blog-card h3,
+[data-theme="dark"] .blog-card p,
+[data-theme="dark"] .read-more {
+  color: #e0e0e0 !important;
+}
+
+[data-theme="dark"] .blog-card h3 {
+  color: #4dabf7 !important;
+}
+
+[data-theme="dark"] .read-more {
+  color: #4dabf7 !important;
+}
+
 
 
 

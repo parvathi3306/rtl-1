@@ -232,9 +232,9 @@ const Services = () => {
 
           <div className="explore-service-card">
             <div className="image-wrapper">
-              <img src={cf} alt="Customer First" />
+              <img src={cf} alt="CustomerFirst" />
             </div>
-            <Link to="/customer-first" className="explore-service-label">{t('customerFirst')}</Link>
+            <Link to="/customerfirst" className="explore-service-label">{t('CustomerFirst')}</Link>
           </div>
 
           <div className="explore-service-card">
@@ -248,21 +248,21 @@ const Services = () => {
             <div className="image-wrapper">
               <img src={data } alt="Data and AI" />
             </div>
-            <Link to="/data-ai" className="explore-service-label">{t('dataAi')}</Link>
+            <Link to="/dataai" className="explore-service-label">{t('dataAi')}</Link>
           </div>
 
           <div className="explore-service-card">
             <div className="image-wrapper">
-              <img src={em} alt="Enterprise Management" />
+              <img src={em} alt="EnterpriseManagement" />
             </div>
-            <Link to="/enterprise-management" className="explore-service-label">{t('enterpriseManagement')}</Link>
+            <Link to="/enterprisemanagement" className="explore-service-label">{t('enterpriseManagement')}</Link>
           </div>
 
           <div className="explore-service-card">
             <div className="image-wrapper">
               <img src={iis} alt="Intelligent Industry" />
             </div>
-            <Link to="/intelligent-industry" className="explore-service-label">{t('intelligentIndustry')}</Link>
+            <Link to="/intelligentindustry" className="explore-service-label">{t('intelligentIndustry')}</Link>
           </div>
 
         </div>

@@ -248,7 +248,7 @@
   display: flex;
   justify-content: space-between;
   align-items: stretch;
-  padding: 10px 10%;
+  padding: 5px ;
   background-color: #fff;
   gap: 30px;
 }
@@ -378,7 +378,7 @@
 .it-services {
     background: url no-repeat center center/cover;
     text-align: center;
-    padding: 20px 0px;
+    padding: 5px 0px;
     color: #fff;
 }
 
@@ -490,7 +490,7 @@
 
 /*section5 IT Industries*/
 .industries-section {
-  padding: 10px 10%;
+  padding: 5px 10%;
   background-color: #f9f9f9;
 }
 
@@ -509,11 +509,13 @@
 .industries-text h2 {
   font-size: 1.5rem;
   margin-bottom: 20px;
+  text-align: justify;
 }
 
 .industries-text p {
   margin-bottom: 20px;
   color: #555;
+  text-align: justify;
 }
 
 .industries-text ul {

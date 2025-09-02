@@ -44,6 +44,9 @@ function AboutUs() {
       t2Before: 'Our deployment cycles were slow, error-prone, and lacked automation, which cost us valuable time.',
       t2After: 'After implementing CI/CD pipelines and container orchestration, deployments became 80% faster and fully automated.',
       t2Client: '– Priya S., VP of Technology, CloudNova',
+      expert1Name: 'John Doe',
+      expert2Name: 'Sarah Smith',
+      expert3Name: 'Michael Brown',
     },
     he: {
       heroTitle: 'עלינו',
@@ -73,6 +76,9 @@ function AboutUs() {
       t2Before: 'מחזורי הפריסה היו איטיים ומועדים לשגיאות וחסרי אוטומציה, מה שעלותו לנו זמן יקר.',
       t2After: 'לאחר יישום CI/CD ותזמור קונטיינרים, הפריסות הפכו למהירות ב-80% ואוטומטיות לחלוטין.',
       t2Client: '– פריה ס., סמנכ״לית טכנולוגיה, CloudNova',
+      expert1Name: 'ג׳ון דו',
+      expert2Name: 'שרה סמית',
+      expert3Name: 'מייקל בראון',
     },
     ar: {
       heroTitle: 'من نحن',
@@ -102,6 +108,9 @@ function AboutUs() {
       t2Before: 'كانت دورات النشر بطيئة ومعرضة للأخطاء وتفتقر إلى الأتمتة، مما كلفنا وقتًا ثمينًا.',
       t2After: 'بعد تنفيذ خطوط CI/CD وتنظيم الحاويات، أصبحت عمليات النشر أسرع بنسبة 80% ومؤتمتة بالكامل.',
       t2Client: '– بريا س., نائبة الرئيس للتكنولوجيا، CloudNova',
+      expert1Name: 'جون دو',
+      expert2Name: 'سارة سميث',
+      expert3Name: 'مايكل براون',
     },
   }), []);
 
@@ -201,31 +210,31 @@ function AboutUs() {
 
 
 
-<section class="expert-team-section">
-  <h2 class="expert-team-title">{t('expertTitle')}</h2>
-  <p class="expert-team-subtitle">{t('expertSubtitle')}</p>
+<section className="expert-team-section">
+  <h2 className="expert-team-title">{t('expertTitle')}</h2>
+  <p className="expert-team-subtitle">{t('expertSubtitle')}</p>
 
-  <div class="expert-testimonials">
+  <div className="expert-testimonials">
 
-    <div class="expert-card">
-      <img src={men1} alt="John Doe" class="expert-photo" />
-      <div class="expert-name">John Doe</div>
-      <div class="expert-position">{t('expert1Pos')}</div>
-      <div class="expert-text">{t('expert1Text')}</div>
+    <div className="expert-card">
+      <img src={men1} alt={t('expert1Name')} className="expert-photo" />
+      <div className="expert-name">{t('expert1Name')}</div>
+      <div className="expert-position">{t('expert1Pos')}</div>
+      <div className="expert-text">{t('expert1Text')}</div>
     </div>
 
-    <div class="expert-card">
-      <img src={lady} alt="Sarah Smith" class="expert-photo" />
-      <div class="expert-name">Sarah Smith</div>
-      <div class="expert-position">{t('expert2Pos')}</div>
-      <div class="expert-text">{t('expert2Text')}</div>
+    <div className="expert-card">
+      <img src={lady} alt={t('expert2Name')} className="expert-photo" />
+      <div className="expert-name">{t('expert2Name')}</div>
+      <div className="expert-position">{t('expert2Pos')}</div>
+      <div className="expert-text">{t('expert2Text')}</div>
     </div>
 
-    <div class="expert-card">
-      <img src={men2} alt="Michael Brown" class="expert-photo" />
-      <div class="expert-name">Michael Brown</div>
-      <div class="expert-position">{t('expert3Pos')}</div>
-      <div class="expert-text">{t('expert3Text')}</div>
+    <div className="expert-card">
+      <img src={men2} alt={t('expert3Name')} className="expert-photo" />
+      <div className="expert-name">{t('expert3Name')}</div>
+      <div className="expert-position">{t('expert3Pos')}</div>
+      <div className="expert-text">{t('expert3Text')}</div>
     </div>
 
   </div>

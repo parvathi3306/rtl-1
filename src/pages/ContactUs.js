@@ -123,34 +123,50 @@ function ContactUs() {
       </section>
 
       <section className="contact-section">
-        <div className="contact-container">
-          <div className="contact-card">
-            <div className="icon-circle">📞</div>
-            <h3>{t('makeCall')}</h3>
-            <p>{t('sales')}: +233 456 789 788</p>
-            <p>{t('service')}: +555-7890-123</p>
-          </div>
-          <div className="contact-card">
-            <div className="icon-circle">✉️</div>
-            <h3>{t('sendEmail')}</h3>
-            <p>{t('support')}: thestackly@gmail.com</p>
-          </div>
-          <div className="contact-card">
-            <div className="icon-circle">📍</div>
-            <h3>{t('visitOffice')}</h3>
-            <p>455 West Orchard Street</p>
-            <p>Kings Mountain</p>
-          </div>
-          <div className="contact-card">
-            <div className="icon-circle">💬</div>
-            <h3>{t('liveChat')}</h3>
-            <p>{t('instantSupport')}</p>
-            <p>{t('available247')}</p>
-          </div>
-        </div>
-      </section>
+  <div className="contact-container">
+    <div className="contact-card">
+      <div className="icon-circle">
+        <span role="img" aria-label="phone">📞</span>
+      </div>
+      <h3>{t('makeCall')}</h3>
+      <p>
+        {t('sales')}: +233 456 789 788<br />
+        {t('service')}: +555-7890-123
+      </p>
+    </div>
+    <div className="contact-card">
+      <div className="icon-circle">
+        <span role="img" aria-label="email">✉️</span>
+      </div>
+      <h3>{t('sendEmail')}</h3>
+      <p>
+        {t('support')}: thestackly@gmail.com
+      </p>
+    </div>
+    <div className="contact-card">
+      <div className="icon-circle">
+        <span role="img" aria-label="office">📍</span>
+      </div>
+      <h3>{t('visitOffice')}</h3>
+      <p>
+        455 West Orchard Street<br />
+        Kings Mountain
+      </p>
+    </div>
+    <div className="contact-card">
+      <div className="icon-circle">
+        <span role="img" aria-label="chat">💬</span>
+      </div>
+      <h3>{t('liveChat')}</h3>
+      <p>
+        {t('instantSupport')}<br />
+        {t('available247')}
+      </p>
+    </div>
+  </div>
+</section>
 
-      <section className="contact-full">
+      <div className="contact-full">
         <div className="contact-left">
           <img src={contactus} alt="Contact Us" />
         </div>
@@ -177,22 +193,9 @@ function ContactUs() {
             <p>{t('submittedText')}</p>
           </div>
         )}
-      </section>
+      </div>
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-      <section class="map-section">
+      <section className="map-section">
   <iframe 
     src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.081042933356!2d-122.41941538468158!3d37.774929779759424!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8085808c2f0f5f9b%3A0x5f3c4e20e6b82a43!2sSan%20Francisco!5e0!3m2!1sen!2sus!4v1702462820472!5m2!1sen!2sus" 
     allowfullscreen="" 
@@ -200,18 +203,8 @@ function ContactUs() {
   </iframe>
 </section>
 
-
-
-
-
-
-
-
-
-
-
-<section class="contact-banner">
-  <div class="contact-banner-content">
+      <section className="contact-banner">
+  <div className="contact-banner-content">
     <h2>{t('bannerTitle')}</h2>
     <p>{t('bannerText')}</p>
   </div>

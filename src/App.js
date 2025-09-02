@@ -57,6 +57,7 @@ const AppLayout = () => {
           paddingTop: showHeaderAndFooter ? "70px" : "0",
           minHeight: "calc(100vh - 70px)",
           overflowY: "auto",
+          overflowX: "hidden", // <-- Add this line
         }}
       >
         <Routes>

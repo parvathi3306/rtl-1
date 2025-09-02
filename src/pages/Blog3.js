@@ -93,7 +93,7 @@ const Blog3 = () => {
           <p>{t("p5Body")}</p>
         </div>
 
-        <a href="/data-ai" className="ai-read-more">
+        <a href="/dataai" className="ai-read-more">
           {t("readMore")}
         </a>
       </div>
